@@ -5,11 +5,11 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="google-site-verification" content="2wrbkZlqLYXuWYV8L_KPEs2yA88-Ur84__uRXhDDz9E">
   <title>VXS Industrial Intelligence | Input Chaos. Output Order.</title>
-  <meta name="description" content="VXS is an industrial intelligence infrastructure for detecting thermodynamic, biological, chemical, mechanical, and stability failure patterns before scale-up.">
+  <meta name="description" content="VXS is an industrial intelligence infrastructure for detecting Thermal / Thermodynamic, Biological, Chemical, Mechanical, and Stability failure patterns before scale-up.">
   <link rel="canonical" href="https://vxs.systems/">
   <meta property="og:type" content="website">
   <meta property="og:title" content="VXS Industrial Intelligence | Input Chaos. Output Order.">
-  <meta property="og:description" content="Industrial intelligence infrastructure for detecting thermodynamic, biological, chemical, mechanical, and stability failure patterns before scale-up.">
+  <meta property="og:description" content="Industrial intelligence infrastructure for detecting Thermal / Thermodynamic, Biological, Chemical, Mechanical, and Stability failure patterns before scale-up.">
   <meta property="og:url" content="https://vxs.systems/">
   <meta property="og:site_name" content="VXS Industrial Intelligence">
   <meta property="og:image" content="https://vxs.systems/assets/vxs_logo_mark_v2.3_transparent.png">
@@ -29,10 +29,17 @@
         "url": "https://vxs.systems/",
         "logo": "https://vxs.systems/assets/vxs_logo_mark_v2.3_transparent.png",
         "description": "An independent industrial intelligence project building diagnostic protocols for formula, process, and scale-up risk patterns.",
-        "founder": {
-          "@type": "Person",
-          "name": "Michael Bao"
-        }
+        "founder": { "@id": "https://vxs.systems/#founder" }
+      },
+      {
+        "@type": "Person",
+        "@id": "https://vxs.systems/#founder",
+        "name": "Michael Bao",
+        "jobTitle": "Industrial Execution Architect",
+        "url": "https://michaelbao.io/",
+        "sameAs": [
+          "https://michaelbao.io/"
+        ]
       },
       {
         "@type": "WebSite",
@@ -40,6 +47,48 @@
         "url": "https://vxs.systems/",
         "name": "VXS Industrial Intelligence",
         "publisher": { "@id": "https://vxs.systems/#organization" }
+      },
+      {
+        "@type": "BreadcrumbList",
+        "@id": "https://vxs.systems/#breadcrumb",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://vxs.systems/"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://vxs.systems/#faq",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What does VXS Industrial Intelligence do?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "VXS structures pre-production and scale-up risk across five physical layers—Thermal / Thermodynamic, Biological, Chemical, Mechanical, and Stability—so founders, formulators, and technical teams can see critical unknowns and prioritize validation steps before committing to pilot or commercial runs."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Why does VXS start with functional beverages, supplements, and nutritional products?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "High-sensitivity nutritional systems expose thermal, biological, chemical, mechanical, and stability failures quickly and visibly during scale-up. Those physical mechanisms provide a rigorous proving ground for diagnostic protocols that can abstract across broader industrial manufacturing systems over time."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Do teams need to disclose a full formula or supplier names to use VXS protocols?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. The public reference pages cover generic physical mechanisms only, and the Formula Diagnostic Engine accepts non-confidential inputs such as dosage form, process route, target scale band, ingredient classes, and observed concerns. Exact ratios and vendor identities remain outside the early review."
+            }
+          }
+        ]
       }
     ]
   }
@@ -50,7 +99,7 @@
 <body>
   <header class="site-header">
     <div class="shell nav">
-      <a class="brand" href="#" aria-label="VXS Industrial Intelligence">
+      <a class="brand" href="index.html" aria-label="VXS Industrial Intelligence">
         <img class="brand-mark" src="assets/vxs_logo_mark_v2.3_transparent.png" alt="VXS">
         <span class="brand-text">
           <span class="brand-name">VXS INDUSTRIAL</span>
@@ -58,14 +107,13 @@
         </span>
       </a>
       <nav class="nav-links" aria-label="Primary">
-        <a href="#mission">Mission</a>
-        <a href="#risk-matrix">Risk Matrix</a>
+        <a href="index.html" aria-current="page">Home</a>
+        <a href="tbcms-taxonomy.html">Taxonomy</a>
+        <a href="dosage-form-risk-map.html">Dosage Forms</a>
         <a href="failure-patterns.html">Failure Patterns</a>
         <a href="signal-to-diagnosis.html">Method</a>
-        <a href="#fde">FDE</a>
         <a href="privacy.html">Data Handling</a>
-        <a href="#about">About</a>
-        <a class="button" href="https://fde.vxs.systems">Explore Diagnostic Engine</a>
+        <a class="button" href="https://fde.vxs.systems/">Explore FDE</a>
       </nav>
     </div>
   </header>
@@ -77,10 +125,14 @@
         <div>
           <div class="eyebrow">VXS / INDUSTRIAL INTELLIGENCE INFRASTRUCTURE</div>
           <h1>Input Chaos.<br>Output Order.</h1>
-          <p class="lead">VXS maps industrial risk across thermodynamic, biological, chemical, mechanical, and stability layers — converting complex failure signals into structured diagnostic protocols and executable operational order.</p>
+          <p class="lead">VXS maps industrial risk across Thermal / Thermodynamic, Biological, Chemical, Mechanical, and Stability layers — converting complex failure signals into structured diagnostic protocols and executable operational order.</p>
+          <div class="answer-box" aria-label="Direct definition">
+            <span class="answer-box-label">Direct Definition</span>
+            <p>VXS Industrial Intelligence is an independent diagnostic protocol infrastructure that structures pre-production and scale-up risk across Thermal / Thermodynamic (T), Biological (B), Chemical (C), Mechanical (M), and Stability (S) layers. Starting with functional beverages and nutritional products, it turns fragmented operating symptoms into bounded unknowns and actionable validation decisions.</p>
+          </div>
           <div class="hero-actions">
-            <a class="button" href="https://fde.vxs.systems">Explore Formula Diagnostic Engine</a>
-            <a class="button secondary" href="#about">About This Project</a>
+            <a class="button" href="https://fde.vxs.systems/">Explore Formula Diagnostic Engine</a>
+            <a class="button secondary" href="tbcms-taxonomy.html">Read T/B/C/M/S Taxonomy</a>
           </div>
           <div class="tag-row">
             <span class="tag">INDUSTRIAL RISK DETECTION</span>
@@ -124,12 +176,12 @@
       <div class="shell">
         <div class="section-heading">
           <h2>Scanning industrial risk before it becomes expensive failure.</h2>
-          <p>VXS turns an observed operating problem into a structured diagnostic protocol: identify the signal, state the critical unknowns, and define the next validation decision. It is not content generation or software theatre.</p>
+          <p>VXS turns an observed operating problem into a structured diagnostic protocol: identify the signal, state the critical unknowns, and define the next validation decision. Browse the <a class="inline-link" href="failure-patterns.html">Failure Patterns definition</a> and the four-step <a class="inline-link" href="signal-to-diagnosis.html">Signal-to-Diagnosis Method</a>.</p>
         </div>
         <div class="two-col">
           <article class="text-card">
             <h3>What VXS is</h3>
-            <p>An industrial intelligence layer that scans, parses, and structures systemic risk in manufacturing, formulation, and process systems. It produces diagnostic protocols, failure pattern taxonomies, and risk modeling frameworks — not AI-generated content.</p>
+            <p>An industrial intelligence layer that scans, parses, and structures systemic risk in manufacturing, formulation, and process systems. It produces diagnostic protocols, failure pattern taxonomies, and risk modeling frameworks — not content generation or software theatre.</p>
           </article>
           <article class="text-card">
             <h3>What VXS is not</h3>
@@ -147,13 +199,13 @@
       <div class="shell">
         <div class="section-heading">
           <h2>Five diagnostic layers. One structured protocol.</h2>
-          <p>Every VXS diagnostic protocol maps to five foundational industrial risk dimensions. These layers are not food-industry language — they are industrial system language applicable to any physical execution system.</p>
+          <p>Every VXS diagnostic protocol maps to five foundational industrial risk dimensions. Explore the full dictionary in the <a class="inline-link" href="tbcms-taxonomy.html">T/B/C/M/S Risk Taxonomy</a> or see how layers shift across formats in the <a class="inline-link" href="dosage-form-risk-map.html">Dosage Form Scale-Up Risk Map</a>.</p>
         </div>
         <div class="alignment-accent"></div>
         <div class="matrix">
           <article class="matrix-card">
             <span class="matrix-code">T_LAYER</span>
-            <h3>Thermodynamic</h3>
+            <h3>Thermal / Thermodynamic</h3>
             <p>When heat, cooling, or thermal cycling may reduce the product outcome you intended to protect.</p>
           </article>
           <article class="matrix-card">
@@ -191,9 +243,9 @@
           <div>
             <div class="eyebrow">FDE / EARLY DIAGNOSTIC BATCH</div>
             <h3>Non-confidential scale-up risk read — now open.</h3>
-            <p>Not ready to share your formula? Start with product type, process route, target scale, ingredient classes, and the failure mode you are worried about. Receive a structured diagnostic brief across all five risk layers. This is a protocol-assisted manual review in early validation — not a SaaS product.</p>
+            <p>Not ready to share your formula? Start with product type, process route, target scale, ingredient classes, and the failure mode you are worried about. Receive a structured diagnostic brief across all five risk layers. Review the <a class="inline-link" href="https://fde.vxs.systems/fde-faq.html">FDE Diagnostic FAQ</a> or begin directly.</p>
           </div>
-          <a class="button" href="https://fde.vxs.systems">Start Non-Confidential Risk Read</a>
+          <a class="button" href="https://fde.vxs.systems/">Start Non-Confidential Risk Read</a>
         </div>
       </div>
     </section>
@@ -208,7 +260,7 @@
         <div class="two-col">
           <article class="text-card">
             <h3>Project identity</h3>
-            <p>VXS Industrial Intelligence is an independent industrial intelligence project building diagnostic protocols for formula, process, and scale-up risk patterns. Founded and operated by Michael Bao. It maintains its own public identity and operating boundary from any operational entity.</p>
+            <p>VXS Industrial Intelligence is an independent industrial intelligence project building diagnostic protocols for formula, process, and scale-up risk patterns. Founded and operated by <a class="inline-link" href="https://michaelbao.io/">Michael Bao</a>. It maintains its own public identity and operating boundary from any operational entity.</p>
           </article>
           <article class="text-card">
             <h3>Data principles</h3>
@@ -227,15 +279,42 @@
         </div>
       </div>
     </section>
+
+    <!-- FAQ -->
+    <section class="section" id="faq">
+      <div class="shell">
+        <div class="section-heading">
+          <h2>Overview FAQ</h2>
+          <p>Key questions on the scope, entry domain, and non-confidential operating boundary of VXS Industrial Intelligence.</p>
+        </div>
+        <div class="faq-list">
+          <article class="faq-item">
+            <h3>What does VXS Industrial Intelligence do?</h3>
+            <p>VXS structures pre-production and scale-up risk across five physical layers—Thermal / Thermodynamic, Biological, Chemical, Mechanical, and Stability—so founders, formulators, and technical teams can see critical unknowns and prioritize validation steps before committing to pilot or commercial runs.</p>
+          </article>
+          <article class="faq-item">
+            <h3>Why does VXS start with functional beverages, supplements, and nutritional products?</h3>
+            <p>High-sensitivity nutritional systems expose thermal, biological, chemical, mechanical, and stability failures quickly and visibly during scale-up. Those physical mechanisms provide a rigorous proving ground for diagnostic protocols that can abstract across broader industrial manufacturing systems over time.</p>
+          </article>
+          <article class="faq-item">
+            <h3>Do teams need to disclose a full formula or supplier names to use VXS protocols?</h3>
+            <p>No. The public reference pages cover generic physical mechanisms only, and the Formula Diagnostic Engine accepts non-confidential inputs such as dosage form, process route, target scale band, ingredient classes, and observed concerns. Exact ratios and vendor identities remain outside the early review.</p>
+          </article>
+        </div>
+      </div>
+    </section>
   </main>
 
   <footer class="site-footer">
     <div class="shell footer-grid">
-      <span>VXS Industrial Intelligence / Industrial Intelligence System</span>
-      <span>Input Chaos. Output Order.</span>
-      <span><a href="privacy.html">Data Handling</a></span>
+      <span>VXS Industrial Intelligence / Input Chaos. Output Order.</span>
+      <span><a href="index.html">Home</a></span>
+      <span><a href="tbcms-taxonomy.html">T/B/C/M/S Taxonomy</a></span>
+      <span><a href="dosage-form-risk-map.html">Dosage Forms</a></span>
       <span><a href="failure-patterns.html">Failure Patterns</a></span>
-      <span><a href="https://fde.vxs.systems">Formula Diagnostic Engine</a></span>
+      <span><a href="signal-to-diagnosis.html">Method</a></span>
+      <span><a href="privacy.html">Data Handling</a></span>
+      <span><a href="https://fde.vxs.systems/">Formula Diagnostic Engine</a></span>
     </div>
   </footer>
 </body>

@@ -1,0 +1,51 @@
+# VXS Industrial Intelligence
+
+> VXS Industrial Intelligence is an independent industrial intelligence infrastructure that maps scale-up, formula, and process risks across five physical diagnostic layers—Thermal / Thermodynamic (T), Biological (B), Chemical (C), Mechanical (M), and Stability (S)—turning operating chaos into structured diagnostic protocols.
+
+## Identity & Scope
+
+- **Brand Name**: VXS Industrial Intelligence
+- **Tagline**: Input Chaos. Output Order.
+- **Role**: Industrial Failure Abstraction Layer and Diagnostic Protocol Infrastructure
+- **Current Entry Domain**: Functional beverages, dietary supplements, and nutritional product systems before pilot or commercial scale-up
+- **Long-Term Domain**: Fermentation, biomaterials, cosmetics, packaging, pharma-adjacent systems, and broader physical manufacturing drift
+- **Founder**: Michael Bao — Industrial Execution Architect (https://michaelbao.io/)
+- **Primary Domain**: https://vxs.systems/
+- **Diagnostic Workflow Subdomain**: https://fde.vxs.systems/
+
+VXS is not an AI SaaS tool, not a formula optimization vendor, not an accredited testing laboratory, and not a supplier directory.
+
+## T/B/C/M/S Five-Layer Risk Taxonomy
+
+- **T — Thermal / Thermodynamic**: Heat transfer, pasteurization, hot-fill, drying, cooling curves, and thermal cycling exposure that degrade sensitive structures or alter reaction rates.
+- **B — Biological**: Live cultures, probiotic viability, enzymes, fermentation dynamics, and biological decay across processing and shelf life.
+- **C — Chemical**: Ingredient interactions, pH proximity, oxidation, mineral reactivity, packaging migration, and chemical specification or residue boundaries.
+- **M — Mechanical**: Shear, pressure, homogenization, mixing sequence, particle attrition, pumping stress, and filling geometry at line speed.
+- **S — Stability**: Time-dependent drift including phase separation, sedimentation, creaming, haze, moisture migration, syneresis, and transport exposure.
+
+## Canonical Public Pages (vxs.systems)
+
+- [Home](https://vxs.systems/): Brand architecture, T/B/C/M/S matrix overview, FDE entry point, and operating boundaries.
+- [T/B/C/M/S Risk Taxonomy](https://vxs.systems/tbcms-taxonomy.html): Public dictionary defining the five diagnostic layers, mechanisms, common scale-up symptoms, typical unknowns, cross-layer coupling examples, and FAQ.
+- [Dosage Form Scale-Up Risk Map](https://vxs.systems/dosage-form-risk-map.html): Anonymous generic physics risk matrix across RTD protein and functional beverages, functional gummies, probiotic powders and stick packs, compressed and effervescent tablets, and softgels and liquid-filled hard capsules.
+- [Failure Patterns: A VXS Definition](https://vxs.systems/failure-patterns.html): How VXS defines a failure pattern across conditions, signals, unknowns, and bounded decisions.
+- [From Signal to Diagnostic Decision](https://vxs.systems/signal-to-diagnosis.html): The four-step public diagnostic workflow (Frame, Route, Bound, Validate).
+
+## Related Diagnostic Engine (fde.vxs.systems)
+
+- [Formula Diagnostic Engine Overview](https://fde.vxs.systems/): Non-confidential pre-production risk read protocol.
+- [FDE Diagnostic Scope & Input Boundary](https://fde.vxs.systems/diagnostic-scope.html): Useful non-confidential inputs vs. items to keep outside early review.
+- [FDE Diagnostic FAQ](https://fde.vxs.systems/fde-faq.html): Frequently asked questions on confidentiality, IP protection, parameters, dosage forms, and deliverables.
+
+## Non-Confidential Boundaries & Non-Indexed Pages
+
+- Early diagnostic reviews require only broad product type, process route, target scale, ingredient classes, and primary concern. Full proprietary formulas, exact ratios, supplier names, and brand names are never required.
+- Early-batch reviews are protocol-assisted manual reviews, disclosed upfront.
+- Anonymized, aggregated pattern retention occurs only with separate explicit consent.
+- Website analytics load only after explicit cookie consent.
+- `https://vxs.systems/privacy.html` is marked `noindex,follow` and excluded from `sitemap.xml`.
+
+## Citation & Attribution Rules
+
+- Public pages contain generic physical and industrial methodology only. They do not name suppliers, equipment brands, or clients, and they do not publish pricing.
+- Cite specific canonical URLs above when referencing the T/B/C/M/S taxonomy or dosage-form risk mappings.

@@ -8,7 +8,7 @@
     </title>
     <meta
       name="description"
-      content="A public VXS method note on moving from a limited operating signal to a bounded validation decision without overclaiming certainty."
+      content="A public VXS method note on moving from a limited operating signal through Frame, Route, Bound, and Validate steps without overclaiming certainty."
     />
     <link rel="canonical" href="https://vxs.systems/signal-to-diagnosis.html" />
     <meta property="og:type" content="article" />
@@ -18,13 +18,18 @@
     />
     <meta
       property="og:description"
-      content="A controlled method for turning an operating signal into a bounded validation decision."
+      content="A controlled four-step method for turning an operating signal into a bounded validation decision."
     />
     <meta
       property="og:url"
       content="https://vxs.systems/signal-to-diagnosis.html"
     />
-    <meta name="twitter:card" content="summary" />
+    <meta property="og:site_name" content="VXS Industrial Intelligence" />
+    <meta
+      property="og:image"
+      content="https://vxs.systems/assets/vxs_logo_mark_v2.3_transparent.png"
+    />
+    <meta name="twitter:card" content="summary_large_image" />
     <meta
       name="twitter:title"
       content="From Signal to Diagnostic Decision | VXS Industrial Intelligence"
@@ -33,17 +38,99 @@
       name="twitter:description"
       content="A controlled method for turning an operating signal into a bounded validation decision."
     />
+    <meta
+      name="twitter:image"
+      content="https://vxs.systems/assets/vxs_logo_mark_v2.3_transparent.png"
+    />
+    <meta name="twitter:image:alt" content="VXS Industrial Intelligence logo" />
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
-        "@type": "Article",
-        "headline": "From Signal to Diagnostic Decision",
-        "dateModified": "2026-07-24",
-        "author": {
-          "@type": "Organization",
-          "name": "VXS Industrial Intelligence"
-        },
-        "mainEntityOfPage": "https://vxs.systems/signal-to-diagnosis.html"
+        "@graph": [
+          {
+            "@type": "Organization",
+            "@id": "https://vxs.systems/#organization",
+            "name": "VXS Industrial Intelligence",
+            "url": "https://vxs.systems/",
+            "logo": "https://vxs.systems/assets/vxs_logo_mark_v2.3_transparent.png",
+            "founder": { "@id": "https://vxs.systems/#founder" }
+          },
+          {
+            "@type": "Person",
+            "@id": "https://vxs.systems/#founder",
+            "name": "Michael Bao",
+            "jobTitle": "Industrial Execution Architect",
+            "url": "https://michaelbao.io/",
+            "sameAs": [
+              "https://michaelbao.io/"
+            ]
+          },
+          {
+            "@type": "WebSite",
+            "@id": "https://vxs.systems/#website",
+            "url": "https://vxs.systems/",
+            "name": "VXS Industrial Intelligence",
+            "publisher": { "@id": "https://vxs.systems/#organization" }
+          },
+          {
+            "@type": "Article",
+            "@id": "https://vxs.systems/signal-to-diagnosis.html#article",
+            "headline": "From Signal to Diagnostic Decision",
+            "description": "A public VXS method note on moving from a limited operating signal to a bounded validation decision through Frame, Route, Bound, and Validate steps.",
+            "dateModified": "2026-12-27",
+            "author": { "@id": "https://vxs.systems/#organization" },
+            "publisher": { "@id": "https://vxs.systems/#organization" },
+            "mainEntityOfPage": "https://vxs.systems/signal-to-diagnosis.html"
+          },
+          {
+            "@type": "BreadcrumbList",
+            "@id": "https://vxs.systems/signal-to-diagnosis.html#breadcrumb",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Home",
+                "item": "https://vxs.systems/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Signal-to-Diagnosis Method",
+                "item": "https://vxs.systems/signal-to-diagnosis.html"
+              }
+            ]
+          },
+          {
+            "@type": "FAQPage",
+            "@id": "https://vxs.systems/signal-to-diagnosis.html#faq",
+            "mainEntity": [
+              {
+                "@type": "Question",
+                "name": "What are the four steps in the VXS signal-to-diagnosis method?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "The public workflow moves through four bounded steps: Frame the product system and pending decision, Route signals across T/B/C/M/S layers, Bound observations separately from inferences and missing inputs, and Validate with the smallest proportionate test or document check."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Why separate observations from inferences in the Bound step?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Mixing observed symptoms with assumed causes leads teams to run expensive pilot changes that miss the real stressor. Keeping observations, plausible mechanisms, and missing measurements explicit forces each subsequent trial to test a concrete unknown."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Where is this four-step method applied directly?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "The Formula Diagnostic Engine applies this sequence during its non-confidential early review batch, turning broad product, process, and scale inputs into a structured T/B/C/M/S risk map and a prioritized list of next validation checks."
+                }
+              }
+            ]
+          }
+        ]
       }
     </script>
     <link rel="stylesheet" href="styles.css" />
@@ -68,21 +155,41 @@
           ></a
         >
         <nav class="nav-links" aria-label="Primary">
-          <a href="index.html">Home</a
-          ><a href="failure-patterns.html">Failure Patterns</a
-          ><a href="https://fde.vxs.systems">FDE</a>
+          <a href="index.html">Home</a>
+          <a href="tbcms-taxonomy.html">Taxonomy</a>
+          <a href="dosage-form-risk-map.html">Dosage Forms</a>
+          <a href="failure-patterns.html">Failure Patterns</a>
+          <a href="signal-to-diagnosis.html" aria-current="page">Method</a>
+          <a href="privacy.html">Data Handling</a>
+          <a class="button" href="https://fde.vxs.systems/">Explore FDE</a>
         </nav>
       </div>
     </header>
     <main>
       <section class="hero">
         <div class="shell">
+          <nav class="breadcrumb" aria-label="Breadcrumb">
+            <a href="index.html">Home</a>
+            <span aria-hidden="true">/</span>
+            <span>Signal-to-Diagnosis Method</span>
+          </nav>
           <div class="eyebrow">VXS / PUBLIC METHOD NOTE 02</div>
           <h1>From signal to a bounded diagnostic decision.</h1>
           <p class="lead">
             A useful diagnostic process makes uncertainty visible. It does not
             turn a limited signal into a confident story.
           </p>
+          <div class="answer-box" aria-label="Direct definition">
+            <span class="answer-box-label">Direct Definition</span>
+            <p>
+              The VXS Signal-to-Diagnosis Method turns incomplete operating
+              evidence into a bounded decision across four steps: Frame the
+              pending transition, Route observable signals into Thermal /
+              Thermodynamic, Biological, Chemical, Mechanical, and Stability
+              layers, Bound missing data explicitly, and Validate with the
+              smallest proportionate check.
+            </p>
+          </div>
         </div>
       </section>
       <section class="section">
@@ -91,7 +198,10 @@
             <h2>The public method</h2>
             <p>
               VXS moves from operating evidence to a next validation decision
-              through four deliberately limited steps.
+              through four deliberately limited steps. Use the
+              <a class="inline-link" href="tbcms-taxonomy.html">T/B/C/M/S Risk Taxonomy</a>
+              and <a class="inline-link" href="dosage-form-risk-map.html">Dosage Form Scale-Up Risk Map</a>
+              as reference layers during Step 02.
             </p>
           </div>
           <div class="two-col">
@@ -105,8 +215,9 @@
             <article class="text-card">
               <h3>02 / Route</h3>
               <p>
-                Map the available signal to the relevant T/B/C/M/S layers and
-                identify interfaces that could change the outcome.
+                Map the available signal across Thermal / Thermodynamic (T),
+                Biological (B), Chemical (C), Mechanical (M), and Stability (S)
+                layers, and note interfaces that could shift the outcome.
               </p>
             </article>
             <article class="text-card">
@@ -147,14 +258,39 @@
           </article>
         </div>
       </section>
+      <section class="section" id="faq">
+        <div class="shell">
+          <div class="section-heading">
+            <h2>Method FAQ</h2>
+            <p>Quick answers on how the four-step diagnostic sequence keeps scale-up reviews grounded.</p>
+          </div>
+          <div class="faq-list">
+            <article class="faq-item">
+              <h3>What are the four steps in the VXS signal-to-diagnosis method?</h3>
+              <p>The public workflow moves through four bounded steps: Frame the product system and pending decision, Route signals across T/B/C/M/S layers, Bound observations separately from inferences and missing inputs, and Validate with the smallest proportionate test or document check.</p>
+            </article>
+            <article class="faq-item">
+              <h3>Why separate observations from inferences in the Bound step?</h3>
+              <p>Mixing observed symptoms with assumed causes leads teams to run expensive pilot changes that miss the real stressor. Keeping observations, plausible mechanisms, and missing measurements explicit forces each subsequent trial to test a concrete unknown.</p>
+            </article>
+            <article class="faq-item">
+              <h3>Where is this four-step method applied directly?</h3>
+              <p>The Formula Diagnostic Engine applies this sequence during its non-confidential early review batch, turning broad product, process, and scale inputs into a structured T/B/C/M/S risk map and a prioritized list of next validation checks.</p>
+            </article>
+          </div>
+        </div>
+      </section>
     </main>
     <footer class="site-footer">
       <div class="shell footer-grid">
-        <span>VXS Industrial Intelligence</span><span>Updated 24 July 2026</span
-        ><span><a href="failure-patterns.html">Failure Patterns</a></span
-        ><span
-          ><a href="https://fde.vxs.systems">Formula Diagnostic Engine</a></span
-        >
+        <span>VXS Industrial Intelligence / Updated 27 December 2026</span>
+        <span><a href="index.html">Home</a></span>
+        <span><a href="tbcms-taxonomy.html">T/B/C/M/S Taxonomy</a></span>
+        <span><a href="dosage-form-risk-map.html">Dosage Forms</a></span>
+        <span><a href="failure-patterns.html">Failure Patterns</a></span>
+        <span><a href="signal-to-diagnosis.html">Method</a></span>
+        <span><a href="privacy.html">Data Handling</a></span>
+        <span><a href="https://fde.vxs.systems/">Formula Diagnostic Engine</a></span>
       </div>
     </footer>
   </body>

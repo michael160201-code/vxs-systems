@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>T/B/C/M/S Risk Taxonomy | VXS Industrial Intelligence</title>
+  <meta name="description" content="Public dictionary of the VXS T/B/C/M/S five-layer industrial risk taxonomy: Thermal / Thermodynamic, Biological, Chemical, Mechanical, and Stability mechanisms, symptoms, unknowns, and cross-layer coupling.">
+  <link rel="canonical" href="https://vxs.systems/tbcms-taxonomy.html">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="T/B/C/M/S Risk Taxonomy | VXS Industrial Intelligence">
+  <meta property="og:description" content="Public reference dictionary defining the five diagnostic risk layers used to structure scale-up and manufacturing risk scans.">
+  <meta property="og:url" content="https://vxs.systems/tbcms-taxonomy.html">
+  <meta property="og:site_name" content="VXS Industrial Intelligence">
+  <meta property="og:image" content="https://vxs.systems/assets/vxs_logo_mark_v2.3_transparent.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="T/B/C/M/S Risk Taxonomy | VXS Industrial Intelligence">
+  <meta name="twitter:description" content="Structured definitions for Thermal / Thermodynamic, Biological, Chemical, Mechanical, and Stability risk layers.">
+  <meta name="twitter:image" content="https://vxs.systems/assets/vxs_logo_mark_v2.3_transparent.png">
+  <meta name="twitter:image:alt" content="VXS Industrial Intelligence logo">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://vxs.systems/#organization",
+        "name": "VXS Industrial Intelligence",
+        "url": "https://vxs.systems/",
+        "logo": "https://vxs.systems/assets/vxs_logo_mark_v2.3_transparent.png",
+        "description": "An independent industrial intelligence project building diagnostic protocols for formula, process, and scale-up risk patterns.",
+        "founder": { "@id": "https://vxs.systems/#founder" }
+      },
+      {
+        "@type": "Person",
+        "@id": "https://vxs.systems/#founder",
+        "name": "Michael Bao",
+        "jobTitle": "Industrial Execution Architect",
+        "url": "https://michaelbao.io/",
+        "sameAs": [
+          "https://michaelbao.io/"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://vxs.systems/#website",
+        "url": "https://vxs.systems/",
+        "name": "VXS Industrial Intelligence",
+        "publisher": { "@id": "https://vxs.systems/#organization" }
+      },
+      {
+        "@type": "DefinedTermSet",
+        "@id": "https://vxs.systems/tbcms-taxonomy.html#termset",
+        "name": "VXS T/B/C/M/S Industrial Risk Taxonomy",
+        "description": "A five-layer public classification framework organizing formula, process, and scale-up failure signals across Thermal / Thermodynamic, Biological, Chemical, Mechanical, and Stability dimensions.",
+        "url": "https://vxs.systems/tbcms-taxonomy.html",
+        "inDefinedTermSet": "https://vxs.systems/",
+        "hasDefinedTerm": [
+          {
+            "@type": "DefinedTerm",
+            "termCode": "T",
+            "name": "Thermal / Thermodynamic Risk",
+            "description": "Risk arising from heat transfer, pasteurization, hot-fill, drying, cooling curves, and thermal cycling exposure that degrades sensitive structures, alters viscosity, or accelerates downstream reaction rates."
+          },
+          {
+            "@type": "DefinedTerm",
+            "termCode": "B",
+            "name": "Biological Risk",
+            "description": "Risk arising from living or biologically active systems—such as probiotic cultures, enzymes, and fermentation matrices—losing viability, activity, or equilibrium during processing and shelf life."
+          },
+          {
+            "@type": "DefinedTerm",
+            "termCode": "C",
+            "name": "Chemical Risk",
+            "description": "Risk arising from ingredient reactivity, pH proximity, oxidation, mineral interactions, packaging migration, and unmet chemical specification or residue boundaries."
+          },
+          {
+            "@type": "DefinedTerm",
+            "termCode": "M",
+            "name": "Mechanical Risk",
+            "description": "Risk arising from shear rate, pressure drop, homogenization, mixing order, particle attrition, compression force, pumping stress, and filling geometry at production speed."
+          },
+          {
+            "@type": "DefinedTerm",
+            "termCode": "S",
+            "name": "Stability Risk",
+            "description": "Risk arising over time and distribution—including phase separation, sedimentation, creaming, haze, moisture migration, syneresis, and transport-induced drift."
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "@id": "https://vxs.systems/tbcms-taxonomy.html#breadcrumb",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://vxs.systems/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "T/B/C/M/S Risk Taxonomy",
+            "item": "https://vxs.systems/tbcms-taxonomy.html"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://vxs.systems/tbcms-taxonomy.html#faq",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Why does VXS use five diagnostic layers instead of listing defects by product type?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Product names describe commercial formats, whereas physical failures travel through shared mechanisms. Separating Thermal / Thermodynamic, Biological, Chemical, Mechanical, and Stability layers lets teams compare risks across beverages, gummies, powders, tablets, and capsules without conflating a visible symptom with its underlying operating stress."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can a single scale-up problem belong to more than one T/B/C/M/S layer?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. VXS routes every visible symptom to one primary layer so teams know where to start, then flags secondary layers where coupling occurs. For example, excessive heat exposure is logged under Thermal / Thermodynamic risk even when its visible outcome is accelerated browning or reduced live-culture counts."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Does assigning a T/B/C/M/S layer prove the root cause of a failure?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. A layer code is a routing classification, not a laboratory conclusion. It organizes what is observed, highlights which operating parameters are missing, and narrows the next controlled trial, analytical test, or specification check needed to verify the mechanism."
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+  <link rel="stylesheet" href="styles.css">
+  <script src="gdpr.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="shell nav">
+      <a class="brand" href="index.html" aria-label="VXS Industrial Intelligence">
+        <img class="brand-mark" src="assets/vxs_logo_mark_v2.3_transparent.png" alt="VXS">
+        <span class="brand-text">
+          <span class="brand-name">VXS INDUSTRIAL</span>
+          <span class="brand-system">INDUSTRIAL INTELLIGENCE SYSTEM</span>
+        </span>
+      </a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="index.html">Home</a>
+        <a href="tbcms-taxonomy.html" aria-current="page">Taxonomy</a>
+        <a href="dosage-form-risk-map.html">Dosage Forms</a>
+        <a href="failure-patterns.html">Failure Patterns</a>
+        <a href="signal-to-diagnosis.html">Method</a>
+        <a href="privacy.html">Data Handling</a>
+        <a class="button" href="https://fde.vxs.systems/">Explore FDE</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="shell">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <a href="index.html">Home</a>
+          <span aria-hidden="true">/</span>
+          <span>T/B/C/M/S Risk Taxonomy</span>
+        </nav>
+        <div class="eyebrow">VXS / PUBLIC TAXONOMY DICTIONARY</div>
+        <h1>T/B/C/M/S five-layer risk taxonomy.</h1>
+        <p class="lead">A shared physical classification language for routing formula, process, and scale-up signals before committing to pilot or commercial production.</p>
+        <div class="answer-box" aria-label="Direct definition">
+          <span class="answer-box-label">Direct Definition</span>
+          <p>The VXS T/B/C/M/S taxonomy classifies industrial scale-up risk into five physical layers: Thermal / Thermodynamic (T), Biological (B), Chemical (C), Mechanical (M), and Stability (S). It converts field symptoms observed during bench, pilot, or shelf-life checks into structured diagnostic categories that expose critical unknowns before testing or commercial production begins.</p>
+        </div>
+        <div class="page-meta-row">
+          <span>UPDATED 27 DECEMBER 2026</span>
+          <span>PUBLIC REFERENCE LAYER</span>
+          <span>NO PROPRIETARY CODES</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="master-table">
+      <div class="shell">
+        <div class="section-heading">
+          <h2>Five-layer master reference table</h2>
+          <p>Each layer captures a distinct class of physical stress. Field symptoms often show up in the Stability layer first, even when the initiating condition sits in Thermal / Thermodynamic, Chemical, or Mechanical processing.</p>
+        </div>
+        <p class="table-hint">Scroll horizontally to inspect all columns.</p>
+        <div class="table-scroll">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th>Layer</th>
+                <th>Physical Mechanism</th>
+                <th>Common Scale-Up Symptoms</th>
+                <th>Typical Unknowns</th>
+                <th>What It Is Not</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>
+                  <div class="layer-badge-row">
+                    <span class="layer-pill layer-t">T</span>
+                    <strong>Thermal / Thermodynamic</strong>
+                  </div>
+                </td>
+                <td>Heat transfer, enthalpy load, residence time distribution, drying energy, cooling curves, and thermal cycling across batch or continuous equipment.</td>
+                <td>Thickening or grittiness after pasteurization, heat-sensitive active loss, premature browning, scorched notes, uneven gel set during slow tank cooling.</td>
+                <td>Actual product core temperature profile, hold-time spread between center and wall, post-fill cooling rate, cumulative heat exposure during staging.</td>
+                <td>Not a thermal safety validation, not a microbial lethality calculation, and not a substitute for plant heat-penetration studies.</td>
+              </tr>
+              <tr>
+                <td>
+                  <div class="layer-badge-row">
+                    <span class="layer-pill layer-b">B</span>
+                    <strong>Biological</strong>
+                  </div>
+                </td>
+                <td>Cell-membrane integrity, metabolic state, spore dormancy, enzyme kinetics, and fermentation equilibrium in living or biologically active systems.</td>
+                <td>Live-culture counts drifting below label targets before expiry, inconsistent fermentation drop-off, residual enzyme activity altering texture in storage.</td>
+                <td>Baseline viable count entering the line, strain-level tolerance to moisture and acid, metabolic recovery after drying, oxygen exposure across packaging.</td>
+                <td>Not a microbiological challenge test, not a clinical efficacy opinion, and not a regulatory probiotic claim review.</td>
+              </tr>
+              <tr>
+                <td>
+                  <div class="layer-badge-row">
+                    <span class="layer-pill layer-c">C</span>
+                    <strong>Chemical</strong>
+                  </div>
+                </td>
+                <td>Acid-base equilibrium, isoelectric proximity, oxidation pathways, chelation and mineral reactivity, hydrolysis, packaging interaction, and impurity limits.</td>
+                <td>Flocculation near protein isoelectric pH, progressive darkening or off-notes, age gelation in mineral-fortified matrices, unexpected assay gaps or odor transfer.</td>
+                <td>Dissolved oxygen and headspace gas profile, trace metal load in water or excipients, buffering shift after heat, migration or residue test documentation.</td>
+                <td>Not an analytical chemistry certificate, not a toxicological assessment, and not proof of contamination origin.</td>
+              </tr>
+              <tr>
+                <td>
+                  <div class="layer-badge-row">
+                    <span class="layer-pill layer-m">M</span>
+                    <strong>Mechanical</strong>
+                  </div>
+                </td>
+                <td>Shear rate, extensional flow, cavitation, pressure drop, droplet breakup, powder compaction, particle attrition, and mechanical torque at line speed.</td>
+                <td>Viscosity loss after pumping, foaming or air entrapment during filling, broken capsules or capped tablets, inconsistent ribbon or deposit weight.</td>
+                <td>Shear profile across valves and nozzles, pump tip speed versus bench stirrer geometry, blend flowability under hopper head pressure, seal force variation.</td>
+                <td>Not a mechanical design specification, not an equipment selection endorsement, and not a replacement for line commissioning trials.</td>
+              </tr>
+              <tr>
+                <td>
+                  <div class="layer-badge-row">
+                    <span class="layer-pill layer-s">S</span>
+                    <strong>Stability</strong>
+                  </div>
+                </td>
+                <td>Time-dependent phase and mass-transfer drift: Stokes settling, creaming, coalescence, moisture migration, glass-transition shift, syneresis, and vibration fatigue.</td>
+                <td>Sediment layer that resists shaking, oil ring at bottle neck, haze development, gummy sweating or hardening, tablet mottling, stick-pack caking.</td>
+                <td>Water activity equilibrium against headspace and barrier film, distribution temperature swings, stacking load, particle size distribution after full line pass.</td>
+                <td>Not a substitute for real-time shelf-life testing, not an accelerated-aging guarantee, and not a legal shelf-life declaration.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="coupling">
+      <div class="shell">
+        <div class="section-heading">
+          <h2>Cross-layer coupling examples</h2>
+          <p>Scale-up failures rarely stay confined to one mechanism. Below are three recurring physical cascades where stress in one layer triggers an observable failure in another.</p>
+        </div>
+        <div class="coupling-grid">
+          <article class="coupling-card">
+            <div class="coupling-arrow">
+              <span class="layer-pill layer-t">T / Thermal</span>
+              <span aria-hidden="true">&rarr;</span>
+              <span class="layer-pill layer-c">C / Chemical</span>
+            </div>
+            <h3>Heat load driving chemical drift</h3>
+            <p>Longer tank hold times and slower post-fill cooling raise cumulative thermal energy. That energy accelerates non-enzymatic browning, acid hydrolysis, and oxidation reactions that remain invisible during rapid bench heating.</p>
+          </article>
+          <article class="coupling-card">
+            <div class="coupling-arrow">
+              <span class="layer-pill layer-t">T / Thermal</span>
+              <span aria-hidden="true">&rarr;</span>
+              <span class="layer-pill layer-b">B / Biological</span>
+            </div>
+            <h3>Thermal exposure collapsing viability</h3>
+            <p>Elevated pasteurization, drying outlet, or melt-stage temperatures damage cell walls and sensitive enzymes. Even when initial counts pass release testing, sub-lethal thermal stress shortens biological survival across shelf life.</p>
+          </article>
+          <article class="coupling-card">
+            <div class="coupling-arrow">
+              <span class="layer-pill layer-m">M / Mechanical</span>
+              <span aria-hidden="true">&rarr;</span>
+              <span class="layer-pill layer-s">S / Stability</span>
+            </div>
+            <h3>Shear mismatch triggering separation</h3>
+            <p>Over-shearing can fragment hydrocolloid backbones while under-homogenization leaves oversized droplets. Both conditions look acceptable immediately after filling, then express weeks later as neck ringing, creaming, or hard-packed sediment.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="faq">
+      <div class="shell">
+        <div class="section-heading">
+          <h2>Taxonomy FAQ</h2>
+          <p>Direct answers on how the T/B/C/M/S classification works alongside laboratory testing and scale-up engineering.</p>
+        </div>
+        <div class="faq-list">
+          <article class="faq-item">
+            <h3>Why does VXS use five diagnostic layers instead of listing defects by product type?</h3>
+            <p>Product names describe commercial formats, whereas physical failures travel through shared mechanisms. Separating Thermal / Thermodynamic, Biological, Chemical, Mechanical, and Stability layers lets teams compare risks across beverages, gummies, powders, tablets, and capsules without conflating a visible symptom with its underlying operating stress.</p>
+          </article>
+          <article class="faq-item">
+            <h3>Can a single scale-up problem belong to more than one T/B/C/M/S layer?</h3>
+            <p>Yes. VXS routes every visible symptom to one primary layer so teams know where to start, then flags secondary layers where coupling occurs. For example, excessive heat exposure is logged under Thermal / Thermodynamic risk even when its visible outcome is accelerated browning or reduced live-culture counts.</p>
+          </article>
+          <article class="faq-item">
+            <h3>Does assigning a T/B/C/M/S layer prove the root cause of a failure?</h3>
+            <p>No. A layer code is a routing classification, not a laboratory conclusion. It organizes what is observed, highlights which operating parameters are missing, and narrows the next controlled trial, analytical test, or specification check needed to verify the mechanism.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section compact">
+      <div class="shell">
+        <div class="fde-callout">
+          <div>
+            <div class="eyebrow">NEXT STEP / APPLY THE TAXONOMY</div>
+            <h3>See how the five layers map to nutritional dosage forms.</h3>
+            <p>Continue to the anonymous <a class="inline-link" href="dosage-form-risk-map.html">Dosage Form Scale-Up Risk Map</a> or review the <a class="inline-link" href="signal-to-diagnosis.html">Signal-to-Diagnosis Method</a> before running a non-confidential read.</p>
+          </div>
+          <a class="button" href="https://fde.vxs.systems/">Open Formula Diagnostic Engine</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="shell footer-grid">
+      <span>VXS Industrial Intelligence / Input Chaos. Output Order.</span>
+      <span><a href="index.html">Home</a></span>
+      <span><a href="tbcms-taxonomy.html">T/B/C/M/S Taxonomy</a></span>
+      <span><a href="dosage-form-risk-map.html">Dosage Forms</a></span>
+      <span><a href="failure-patterns.html">Failure Patterns</a></span>
+      <span><a href="signal-to-diagnosis.html">Method</a></span>
+      <span><a href="privacy.html">Data Handling</a></span>
+      <span><a href="https://fde.vxs.systems/">Formula Diagnostic Engine</a></span>
+    </div>
+  </footer>
+</body>
+</html>
